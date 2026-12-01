@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="22" viewBox="0 0 116 22">
+<defs>
+<linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop class="lcd-top-stop" offset="0.0" stop-color="#0a131b"/><stop class="lcd-bottom-stop" offset="1.0" stop-color="#15222d"/></linearGradient>
+<linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop class="glow-light-stop" offset="0.0" stop-color="#7fd0ff"/><stop class="accent-stop" offset="0.5" stop-color="#2f9bff"/><stop class="glow-dark-stop" offset="1.0" stop-color="#1f62b8"/></linearGradient>
+</defs>
+<rect width="113" height="19" fill="url(#g1)"/>
+<line class="lcd-dim-stroke" x1="0" y1="9.5" x2="113" y2="9.5" stroke="#29475a" stroke-dasharray="1 2"/>
+<rect x="115" y="0" width="1" height="19" fill="url(#g2)"/>
+<rect class="lcd-dim" x="0" y="21" width="113" height="1" fill="#29475a"/>
+</svg>

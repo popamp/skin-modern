@@ -12,25 +12,41 @@ A silver skin with round buttons that take clicks only on their shape and rounde
 ![Popamp Modern: main window, equalizer and playlist in every colour set, and the bar below](preview.png)
 
 A vector skin for [Popamp](https://github.com/popamp/popamp), skin format
-version 1; it needs Popamp 1.2.0 or newer. All artwork is the skin's own.
+version 1, for Popamp 1.4.0 or newer. All artwork is the skin's own.
+
+## Its files
+
+- `skin.toml`: the windows, their elements and the colour sets.
+- `title/`: the title bar every window shares, its buttons and each
+  window's name; the windows differ only in their name.
+- `shade/`: the strip a shaded window becomes, the same for every window.
+- `controls/`: the controls, one file each, with all their states:
+  `transport.svg` (Previous, Play, Pause, Stop, Next, Open),
+  `toggles.svg` (Shuffle, Repeat, EQ, PL), `volume.svg`, `balance.svg`,
+  `position.svg`, `eq-slider.svg` and `eq-buttons.svg` (ON, AUTO,
+  PRESETS). Every window and view takes its controls from here, so each is
+  drawn once, at the size the bar view needs.
+- `main/`, `bar/`, `eq/`, `pl/`, `ml/`, `plugin/`: what is the main
+  window's, the bar view's, the equalizer's, the playlist's, the media
+  library's and the plug-in windows' own.
 
 ## Window or bar
 
 The main window has a second view: a bar across the screen, at its top or
 bottom edge, with the playlist and the equalizer against it. Switch
-between the two in the main menu's "Toolbar mode". This needs Popamp
-1.0.0 or newer. It was a skin of its own before, Popamp Bar.
+between the two in the main menu's "Toolbar mode". It was a skin of its
+own before, Popamp Bar.
 
 ## Colours
 
 The display and the lamps come in three colours: blue, green and pink.
-Pick one in the main menu's "Colours". This needs Popamp 1.0.0 or newer.
+Pick one in the main menu's "Colours".
 The green and pink sets are the blue one with its hue turned, so the body
 stays silver and the light and dark steps keep their places.
 
 ## Install
 
-With Popamp 1.0.0 or newer from [apt.popamp.app](https://apt.popamp.app):
+With Popamp 1.4.0 or newer from [apt.popamp.app](https://apt.popamp.app):
 
 ```sh
 sudo apt install popamp-skin-modern
