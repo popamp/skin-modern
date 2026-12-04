@@ -1172,7 +1172,7 @@ def plugin_window():
 def main():
     T.lines.append("# Popamp Modern: a skin with round buttons and rounded windows, for Popamp 1.4.0.")
     T.lines.append("# Own artwork; labels are DejaVu Sans Condensed Bold outlines. Written by tools/gen_modern_skin.py.")
-    T.table("[meta]", name="Popamp Modern", author="Popamp", format_version=1, min_popamp="1.4.0")
+    T.table("[meta]", name="Popamp Modern", author="Popamp", format_version=1, min_popamp="1.4.2")
     T.table("[colors.Blue]", **BLUE)
     for name, degrees in OTHER_SETS:
         T.table(f"[colors.{name}]", **{key: turned(color, degrees) for key, color in BLUE.items()})
