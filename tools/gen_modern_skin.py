@@ -561,7 +561,7 @@ def main_bar_buttons():
 
 
 def main_shade_view():
-    T.table("[window.shade]", size=[MAIN_W, BAR], cursor="wsnormal", shade_bar="main")
+    T.table("[window.shade]", see_through=True, size=[MAIN_W, BAR], cursor="wsnormal", shade_bar="main")
     main_bar_buttons()
 
 
@@ -779,7 +779,7 @@ def eq_window():
                     "per_row": VOL_STEPS, "map": "falling"},
              thumb=thumb_look("controls/eq-slider.svg", EQ_THUMB_Y, BAND_W, EQ_THUMB_H), thumb_len=EQ_THUMB_H, reset=31,
              wheel_step=-2, cursor="eqslid", menu="eq-presets")
-    T.table("[window.shade]", size=[W, BAR], cursor="eqnormal", shade_bar="eq")
+    T.table("[window.shade]", see_through=True, size=[W, BAR], cursor="eqnormal", shade_bar="eq")
     shade_button(SECOND_AT, "toggle-eq-shade", None, last=True)
     close_button("toggle-eq-window", "eqclose")
 
@@ -950,7 +950,7 @@ def playlist_toml():
             T.lines.append(f'pressed = {val(part(f"pl/item-{key}.svg", 22, 0, 22, 18))}')
             for k, v in act.items():
                 T.lines.append(f"{k} = {val(v)}")
-    T.table("[window.shade]", size=[275, BAR], resize_step=[25, 0], cursor="pnormal", shade_bar="playlist")
+    T.table("[window.shade]", see_through=True, size=[275, BAR], resize_step=[25, 0], cursor="pnormal", shade_bar="playlist")
     shade_button(SECOND_AT, "toggle-pl-shade", "pwinbut", last=True)
     close_button("toggle-playlist-window", "pclose")
 
@@ -1156,7 +1156,7 @@ def plugin_art():
 def plugin_window():
     plugin_art()
     window_head("plug-in windows", id="plugin", placement="docked", empty_press="nothing")
-    normal_view([100, 50], resize_step=[1, 1], cursor="pnormal")
+    normal_view([100, 50], resize_step=[1, 1], cursor="pnormal", see_through=True)
     n, s, b = "normal", PLUGIN_SIDE, PLUGIN_BOTTOM
     T.el(n, type="image", edges=[0, BAR, s, f"end-{b}"], normal="plugin/left.svg", fill="tile")
     T.el(n, type="image", edges=[f"end-{s}", BAR, "end", f"end-{b}"], normal="plugin/right.svg", fill="tile")
